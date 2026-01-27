@@ -1,4 +1,4 @@
-# Text-DocX-Batch-Tool
+# Text-DocX-Batch-Tool(For windows 10 or 11)
 文字與 DocX 批次編輯工具
 
 tag：#txt #word #docx #同步取代 #批次編輯 #關鍵字 #純文字編輯 #格式保留 #同步處理不同文件檔案
