@@ -44,8 +44,11 @@ tag：#txt #word #docx #同步取代 #批次編輯 #關鍵字 #純文字編輯 #
 
 2026/12/4更新：
 區分大小寫選項
+
 TXT 可手動選擇編碼（修正亂碼或轉換編碼）
+
 存檔前自動備份成 `.bak`
+
 搜尋與取代支援表格、頁首頁尾、超連結
 
 
@@ -89,6 +92,9 @@ The message area in the bottom-right corner displays real-time operational logs,
 
 2026/12/4 update：
 Case-sensitive option
+
 Manual encoding selection for TXT files (fix garbled text or convert)
+
 Automatic .bak backup before saving
+
 Search and replace now cover tables, headers/footers and hyperlinks
