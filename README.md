@@ -92,6 +92,7 @@ Real-time Message Prompts:
 The message area in the bottom-right corner displays real-time operational logs, warnings, and errors, keeping you informed about the program's status and processing results.
 
 2026/12/4 update：
+
 Case-sensitive option
 
 Manual encoding selection for TXT files (fix garbled text or convert)
