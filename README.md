@@ -42,6 +42,13 @@ tag：#txt #word #docx #同步取代 #批次編輯 #關鍵字 #純文字編輯 #
 即時訊息提示：
 右下角的訊息區會即時顯示程式的操作狀況、警告和錯誤，可以清楚知道每一步的進展。
 
+2026/12/4更新：
+區分大小寫選項
+TXT 可手動選擇編碼（修正亂碼或轉換編碼）
+存檔前自動備份成 `.bak`
+搜尋與取代支援表格、頁首頁尾、超連結
+
+
 
 This is a convenient tool designed to help you manage and process Word (DocX) and plain text (TXT) files, especially when you need to make extensive content modifications. It allows you to easily search for text, perform batch replacements, and even retain the original formatting of Word documents.
 
@@ -79,3 +86,9 @@ There's also an "Undo Batch" feature to revert to the state before the last batc
 
 Real-time Message Prompts:
 The message area in the bottom-right corner displays real-time operational logs, warnings, and errors, keeping you informed about the program's status and processing results.
+
+2026/12/4 update：
+Case-sensitive option
+Manual encoding selection for TXT files (fix garbled text or convert)
+Automatic .bak backup before saving
+Search and replace now cover tables, headers/footers and hyperlinks
